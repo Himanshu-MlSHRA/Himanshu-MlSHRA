@@ -9,7 +9,6 @@
   "repos_contributed": 32,
   "weekly_contributions": [
     0,
-    0,
     16,
     21,
     0,
@@ -60,55 +59,56 @@
     16,
     0,
     6,
+    0,
     0
   ],
   "month_labels": [
     {
-      "index": 3,
+      "index": 2,
       "month": "Dec"
     },
     {
-      "index": 7,
+      "index": 6,
       "month": "Jan"
     },
     {
-      "index": 11,
+      "index": 10,
       "month": "Feb"
     },
     {
-      "index": 15,
+      "index": 14,
       "month": "Mar"
     },
     {
-      "index": 20,
+      "index": 19,
       "month": "Apr"
     },
     {
-      "index": 24,
+      "index": 23,
       "month": "May"
     },
     {
-      "index": 29,
+      "index": 28,
       "month": "Jun"
     },
     {
-      "index": 33,
+      "index": 32,
       "month": "Jul"
     },
     {
-      "index": 37,
+      "index": 36,
       "month": "Aug"
     },
     {
-      "index": 42,
+      "index": 41,
       "month": "Sep"
     },
     {
-      "index": 46,
+      "index": 45,
       "month": "Oct"
     },
     {
-      "index": 50,
+      "index": 49,
       "month": "Nov"
     }
   ],
