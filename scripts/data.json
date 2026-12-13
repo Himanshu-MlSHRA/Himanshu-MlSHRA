@@ -1,6 +1,6 @@
 {
   "total_contributions": 368,
-  "active_days": 48,
+  "active_days": 46,
   "best_week": 123,
   "current_streak": 0,
   "longest_streak": 6,
@@ -8,7 +8,6 @@
   "total_prs": 5,
   "repos_contributed": 31,
   "weekly_contributions": [
-    21,
     0,
     0,
     8,
@@ -60,59 +59,56 @@
     0,
     29,
     0,
-    2
+    2,
+    0
   ],
   "month_labels": [
     {
-      "index": 0,
-      "month": "Dec"
-    },
-    {
-      "index": 4,
+      "index": 3,
       "month": "Jan"
     },
     {
-      "index": 8,
+      "index": 7,
       "month": "Feb"
     },
     {
-      "index": 12,
+      "index": 11,
       "month": "Mar"
     },
     {
-      "index": 17,
+      "index": 16,
       "month": "Apr"
     },
     {
-      "index": 21,
+      "index": 20,
       "month": "May"
     },
     {
-      "index": 26,
+      "index": 25,
       "month": "Jun"
     },
     {
-      "index": 30,
+      "index": 29,
       "month": "Jul"
     },
     {
-      "index": 34,
+      "index": 33,
       "month": "Aug"
     },
     {
-      "index": 39,
+      "index": 38,
       "month": "Sep"
     },
     {
-      "index": 43,
+      "index": 42,
       "month": "Oct"
     },
     {
-      "index": 47,
+      "index": 46,
       "month": "Nov"
     },
     {
-      "index": 52,
+      "index": 51,
       "month": "Dec"
     }
   ],
