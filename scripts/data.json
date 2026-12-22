@@ -1,12 +1,12 @@
 {
-  "total_contributions": 355,
-  "active_days": 49,
+  "total_contributions": 364,
+  "active_days": 51,
   "best_week": 123,
-  "current_streak": 3,
+  "current_streak": 5,
   "longest_streak": 6,
-  "total_commits": 316,
+  "total_commits": 324,
   "total_prs": 5,
-  "repos_contributed": 32,
+  "repos_contributed": 33,
   "weekly_contributions": [
     0,
     8,
@@ -60,7 +60,7 @@
     0,
     2,
     5,
-    3
+    12
   ],
   "month_labels": [
     {
@@ -114,39 +114,39 @@
   ],
   "languages": [
     {
-      "name": "JavaScript",
-      "bytes": 3687329,
-      "pct": 32.01,
+      "name": "TypeScript",
+      "bytes": 3698914,
+      "pct": 31.21,
       "color": "#B7A9DE"
     },
     {
-      "name": "TypeScript",
-      "bytes": 3514625,
-      "pct": 30.51,
+      "name": "JavaScript",
+      "bytes": 3687329,
+      "pct": 31.12,
       "color": "#78A6C2"
     },
     {
       "name": "QML",
       "bytes": 1453668,
-      "pct": 12.62,
+      "pct": 12.27,
       "color": "#8FBF9F"
     },
     {
       "name": "HTML",
       "bytes": 1165800,
-      "pct": 10.12,
+      "pct": 9.84,
       "color": "#8B877E"
     },
     {
       "name": "CSS",
-      "bytes": 866614,
-      "pct": 7.52,
+      "bytes": 1011560,
+      "pct": 8.54,
       "color": "#B7A9DE"
     },
     {
       "name": "Python",
       "bytes": 660470,
-      "pct": 5.73,
+      "pct": 5.57,
       "color": "#78A6C2"
     }
   ]
