@@ -115,32 +115,32 @@
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 3698914,
-      "pct": 31.21,
+      "bytes": 3704281,
+      "pct": 31.24,
       "color": "#B7A9DE"
     },
     {
       "name": "JavaScript",
       "bytes": 3687329,
-      "pct": 31.12,
+      "pct": 31.09,
       "color": "#78A6C2"
     },
     {
       "name": "QML",
       "bytes": 1453668,
-      "pct": 12.27,
+      "pct": 12.26,
       "color": "#8FBF9F"
     },
     {
       "name": "HTML",
       "bytes": 1165800,
-      "pct": 9.84,
+      "pct": 9.83,
       "color": "#8B877E"
     },
     {
       "name": "CSS",
-      "bytes": 1011560,
-      "pct": 8.54,
+      "bytes": 1014830,
+      "pct": 8.56,
       "color": "#B7A9DE"
     },
     {
